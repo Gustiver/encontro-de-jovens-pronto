@@ -33,14 +33,15 @@ h2.t{font-size:clamp(26px,4vw,38px);margin:10px 0 14px}
 .topbar b{color:var(--or2)}
 /* hero */
 .hero{background:var(--cream);padding:36px 0 40px}
-.hero h1{font-size:clamp(30px,5.4vw,52px);font-weight:800;max-width:860px;margin:12px auto 14px}
-.hero h1 span{color:var(--or)}
+.hero h1{font-size:clamp(30px,5.4vw,50px);font-weight:800;max-width:860px;margin:10px auto 12px}
+.hero h1 span{color:var(--or)}.hero .num52{font-size:1.25em}.semana{display:inline-block;background:var(--navy);color:#fff;font-family:Poppins;font-weight:600;font-size:clamp(14px,2vw,17px);padding:7px 16px;border-radius:30px;margin:2px 0 14px}.subhead{font-family:Poppins;font-weight:700;color:var(--navy);font-size:clamp(20px,3vw,28px);line-height:1.25;max-width:720px;margin:0 auto 8px}.subhead span{color:var(--or)}
 .hero .sub{font-size:clamp(17px,2.2vw,20px);color:var(--mut);max-width:720px;margin:0 auto}
 .hero .mock{width:100%;max-width:560px;height:auto;margin:6px auto 0}
 .price-line{font-size:16px;color:var(--mut);margin:6px 0 18px}
 .price-line b{color:var(--navy);font-size:22px;font-family:Poppins}
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
 .chip{background:#fff;border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:14px;color:var(--navy);font-weight:500}
+@media(max-width:480px){.topbar{font-size:12.5px;padding:7px 8px}.hero{padding-top:18px}.hero .eyebrow{font-size:11px;letter-spacing:1.2px}.hero h1{font-size:27px;margin:8px auto 10px}.semana{font-size:13.5px;margin-bottom:10px}.subhead{font-size:19px;margin-bottom:6px}.hero .sub{font-size:15px;line-height:1.45}.hero .mock{max-width:330px}.price-line{margin:4px 0 12px}}
 /* dor */
 .dor{background:#fff}
 .dores{display:grid;gap:12px;max-width:760px;margin:26px auto 0}
@@ -82,8 +83,8 @@ details.m ul{margin:10px 0 0 18px;font-size:15px;color:var(--mut)}
 .b h3{font-size:22px;margin:8px 0 6px}
 .b p{color:var(--mut);font-size:16px}
 .b .obj{margin-top:10px;font-size:15px;background:#eef2fb;color:var(--navy2);border-radius:8px;padding:8px 12px}
-.b .val{margin-top:10px;font-size:15px}
-.b .val s{color:var(--mut)}.b .val b{color:#1d8a4e}
+.b .val{margin-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.b .val s{color:#d32f2f;font-family:Poppins;font-weight:700;font-size:22px;text-decoration-thickness:2.5px}.b .val .gratis{background:#1d8a4e;color:#fff;font-family:Poppins;font-weight:800;font-size:20px;letter-spacing:1.5px;padding:5px 16px;border-radius:8px;box-shadow:0 4px 12px rgba(29,138,78,.3)}.b .val small{color:var(--mut);font-size:14px}
 @media(max-width:640px){.b{grid-template-columns:1fr}.b img{max-width:280px;margin:0 auto}}
 /* planos */
 .planos{background:linear-gradient(180deg,var(--cream),#fff1e2)}
@@ -147,8 +148,10 @@ footer p{margin-top:8px}
 <header class="hero center">
   <div class="wrap">
     <div class="eyebrow">Para líderes de jovens, adolescentes e célula</div>
-    <h1>Nunca mais chegue ao encontro de jovens <span>sem saber o que fazer</span></h1>
-    <p class="sub">52 encontros completos e prontos para aplicar: dinâmica com passo a passo, versículo, reflexão escrita para ler em voz alta e perguntas para a roda de conversa.</p>
+    <h1><span class="num52">52</span> Encontros Prontos para o seu Grupo de Jovens</h1>
+    <div class="semana">Um encontro para cada semana do ano</div>
+    <p class="subhead">Nunca mais chegue ao encontro <span>sem saber o que fazer</span></p>
+    <p class="sub">Dinâmica com passo a passo, versículo, reflexão escrita para ler em voz alta e perguntas para a roda de conversa.</p>
     <img class="mock" src="hero.webp" alt="Material Encontro de Jovens Pronto no livreto, no tablet e no celular" width="1000" height="818">
     <p class="price-line">A partir de <b>R$16,90</b> · pagamento único</p>
     <a href="#planos" class="btn">Quero os 52 encontros prontos</a>
@@ -233,9 +236,9 @@ footer p{margin-top:8px}
     <div class="center"><div class="eyebrow">No plano Completo</div>
     <h2 class="t">Você ainda leva 3 bônus</h2></div>
     <div class="bonus">
-      <div class="b"><img src="b1.webp" alt="Bônus 1: Plano de Emergência do Líder" data-full="b1_in.webp" loading="lazy" width="620" height="560"><div><span class="tag">BÔNUS 1</span><h3>Plano de Emergência do Líder</h3><p>Um mapa de decisão em uma página e 10 encontros-relâmpago de 15 a 20 minutos, sem nenhum material.</p><div class="obj">Para quando a pergunta é: <b>"tenho 10 minutos e nada pronto, e agora?"</b></div><div class="val"><s>R$19,90</s> · <b>grátis no Completo</b></div></div></div>
-      <div class="b"><img src="b2.webp" alt="Bônus 2: Índice por Tema e Situação" data-full="b2_in.webp" loading="lazy" width="700" height="700"><div><span class="tag">BÔNUS 2</span><h3>Índice por Tema e Situação</h3><p>39 temas, 13 situações do grupo (panelinhas, visitantes, briga, grupo esvaziando), datas especiais e 7 séries prontas de 4 semanas.</p><div class="obj">Para quando a pergunta é: <b>"qual encontro uso para o que o meu grupo está vivendo?"</b></div><div class="val"><s>R$19,90</s> · <b>grátis no Completo</b></div></div></div>
-      <div class="b"><img src="b3.webp" alt="Bônus 3: 30 Quebra-gelos para Integrar Quem Chegou" data-full="b3_in.webp" loading="lazy" width="700" height="700"><div><span class="tag">BÔNUS 3</span><h3>30 Quebra-gelos para Integrar Quem Chegou</h3><p>Brincadeiras de 5 a 10 minutos para aprender nomes, conversar e se enturmar, cada uma com uma dica para incluir o novato.</p><div class="obj">Para quando a pergunta é: <b>"como faço quem chegou agora querer voltar?"</b></div><div class="val"><s>R$19,90</s> · <b>grátis no Completo</b></div></div></div>
+      <div class="b"><img src="b1.webp" alt="Bônus 1: Plano de Emergência do Líder" data-full="b1_in.webp" loading="lazy" width="620" height="560"><div><span class="tag">BÔNUS 1</span><h3>Plano de Emergência do Líder</h3><p>Um mapa de decisão em uma página e 10 encontros-relâmpago de 15 a 20 minutos, sem nenhum material.</p><div class="obj">Para quando a pergunta é: <b>"tenho 10 minutos e nada pronto, e agora?"</b></div><div class="val"><s>R$19,90</s><span class="gratis">GRÁTIS</span><small>no plano Completo</small></div></div></div>
+      <div class="b"><img src="b2.webp" alt="Bônus 2: Índice por Tema e Situação" data-full="b2_in.webp" loading="lazy" width="700" height="700"><div><span class="tag">BÔNUS 2</span><h3>Índice por Tema e Situação</h3><p>39 temas, 13 situações do grupo (panelinhas, visitantes, briga, grupo esvaziando), datas especiais e 7 séries prontas de 4 semanas.</p><div class="obj">Para quando a pergunta é: <b>"qual encontro uso para o que o meu grupo está vivendo?"</b></div><div class="val"><s>R$19,90</s><span class="gratis">GRÁTIS</span><small>no plano Completo</small></div></div></div>
+      <div class="b"><img src="b3.webp" alt="Bônus 3: 30 Quebra-gelos para Integrar Quem Chegou" data-full="b3_in.webp" loading="lazy" width="700" height="700"><div><span class="tag">BÔNUS 3</span><h3>30 Quebra-gelos para Integrar Quem Chegou</h3><p>Brincadeiras de 5 a 10 minutos para aprender nomes, conversar e se enturmar, cada uma com uma dica para incluir o novato.</p><div class="obj">Para quando a pergunta é: <b>"como faço quem chegou agora querer voltar?"</b></div><div class="val"><s>R$19,90</s><span class="gratis">GRÁTIS</span><small>no plano Completo</small></div></div></div>
     </div>
   </div>
 </section>
